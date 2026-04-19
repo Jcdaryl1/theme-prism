@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: "Manrope", sans-serif;
+    color: #202020;
+  }
+
+  /* Aeonik fallback — substitute with Manrope Bold for headings */
+  .font-aeonik {
+    font-family: "Manrope", sans-serif;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+  }
+}
+
+@layer utilities {
+  .tracking-4px {
+    letter-spacing: 4px;
+  }
+  .tracking-2px {
+    letter-spacing: 2px;
+  }
+}
